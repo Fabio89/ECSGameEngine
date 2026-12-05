@@ -18,6 +18,6 @@
     "stb",
     "tinyobjloader",
     "tomlplusplus",
-    "vulkan-hpp"
+    "vulkan-headers"
   ]
 }
