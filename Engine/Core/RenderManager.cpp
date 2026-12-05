@@ -367,17 +367,6 @@ void RenderManager::createLogicalDevice()
         .pNext = &dynamicRenderingFeatures,
         .queueCreateInfoCount = static_cast<UInt32>(queueCreateInfos.size()),
         .pQueueCreateInfos = queueCreateInfos.data(),
-        .enabledLayerCount = [&]
-        {
-            if constexpr (vk::EnableValidationLayers)
-                return static_cast<UInt32>(RenderUtils::ValidationLayers.size());
-            else return 0;
-        }(),
-        .ppEnabledLayerNames = [&]
-        {
-            if constexpr (vk::EnableValidationLayers) return RenderUtils::ValidationLayers.data();
-            else return nullptr;
-        }(),
         .enabledExtensionCount = static_cast<UInt32>(RenderUtils::DeviceExtensions.size()),
         .ppEnabledExtensionNames = RenderUtils::DeviceExtensions.data(),
         .pEnabledFeatures = &deviceFeatures,

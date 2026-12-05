@@ -101,7 +101,7 @@ void TranslateTool::update()
             {
                 Vec3 delta = getDelta(constraint, *projectedCursorPosition);
                 t.position += getDelta(constraint, *projectedCursorPosition);
-                log(std::format("[[[ {}, {}, {} ]]]", delta.x, delta.y, delta.z));
+                //log(std::format("[[[ {}, {}, {} ]]]", delta.x, delta.y, delta.z));
             });
         }
         m_projectedCursorPositionLastFrame = projectedCursorPosition;
